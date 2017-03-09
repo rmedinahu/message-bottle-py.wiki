@@ -1,1 +1,5 @@
 ## Overview
+
+The project at hand is to create a message board system that allows the interaction between multiple users. The users must be able to leave messages that are kept in place over time in order to allow other users that are offline to view the message at another given point when they login. The system must have a login feature that keeps track of all current user accounts along with the creation of new accounts. The user must be able to navigate through specific topics that are being discussed and see the responses when clicking on the topics.
+
+The framework choice that will be managing everything is up to you, choose the frame that you are most comfortable with or one that you believe would provide the best experience for the users and yourselfs. The project must be documented to allow continues development in the future. The project can be broken up to multiple modules allowing independent development on different parts of the project, such as developing the user management and having that independent of site navigation.
