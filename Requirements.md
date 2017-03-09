@@ -47,6 +47,7 @@
 #### DESIGN REQUIREMENTS (design constraints?)
 * Home page, User Page, Sign in, Sign up, User Profile, User edit
 * Logo
+* Cross Platform browsing
 
 #### IMPLEMENTATION REQUIREMENTS (contraints on the way the software is built)
 * Should scale to handle 1000 concurrent users
