@@ -1,28 +1,58 @@
 *FURPS+*
 
 #### FUNCTIONAL REQUIREMENTS (what the program should do?)
-* list requirements here
+* Authentication
+* Administrative functions
+* User functions
+* Registration for new users
+* Creation of threads
+* Creation of responses
+* View all threads
+* View the views, timestamps
+* Sharing threads in chat
+* Widgets
+* Profiles
+* Unicode/Emoji support
+* Chat user list
+* Rating
+* User/Administrator Analytics
+
+
 
 #### USABILITY REQUIREMENTS (what the program should look like?)
-* list requirements here
+* Grid system that displays most popular threads
+* View Trends topics/words
+* Bug reporting
+* Users must be able to create a thread when navigating inside the different topics with a single click
+* Users must be able to access their account details with a single click from any page
+* Moderators should be able to use specific thread functions a single click when viewing threads
+
 
 #### RELIABILITY REQUIREMENTS (how reliable the system should be?)
-* list requirements here
+* The program will not be down more than 10 days in a year
+* Updating should not take longer than an hour
+* Users can report bugs/issues
+
 
 #### PERFORMANCE REQUIREMENTS (how efficient should the system be?)
-* list requirements here
+* Events should be received and accepted within 500 milliseconds
+* Users should receive feedback on any event within 1000 milliseconds
+
 
 #### SUPPORTABILITY REQUIREMENTS (how easy should the be to support?)
-* list requirements here
+* The Program must be well documented, allowing new programmers to pick up the program and continue development 
+* Bug reports that are created by users
+
 
 #### DESIGN REQUIREMENTS (design constraints?)
-* list requirements here
+* Home page, User Page, Sign in, Sign up, User Profile, User edit
+* Logo
 
 #### IMPLEMENTATION REQUIREMENTS (contraints on the way the software is built)
-* list requirements here
+* Should scale to handle 1000 concurrent users
 
 #### INTERFACE REQUIREMENTS (interfaces with other systems?)
-* list requirements here
+* Firechat Plugin
 
 #### PHYSICAL REQUIREMENTS (hardware requirements?)
-* list requirements here
+* T1 Micro
