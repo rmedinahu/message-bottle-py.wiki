@@ -1,5 +1,22 @@
 *FURPS+*
 
+### Requirements Narrative:
+* Allow the users to create accounts
+* Users must be able to create threads
+* Users must be able to edit threads
+* Users need to be able to respond to existing threads
+* Users need to be able to interact with others in real time via live chat
+* Moderators must be able to edit,hide,delete,lock threads
+
+### Requirements User Story:
+* As a user, I must should be able to edit threads that I have created in case there was a mistake.
+* As a user, I should be able to delete threads
+* As a user, I should be able to change my password if i know my current password
+* As a user, I need the ability to reset my password in case I forget it completely
+* As a user, i need to be able to search for specific topics that interest me
+
+
+
 #### FUNCTIONAL REQUIREMENTS (what the program should do?)
 * Authentication
 * Administrative functions
