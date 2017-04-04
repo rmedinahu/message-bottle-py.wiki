@@ -74,3 +74,9 @@
 
 #### PHYSICAL REQUIREMENTS (hardware requirements?)
 * T1 Micro
+
+Class Diagram
+
+|        Thread        |        Response        |
+| -------------------- | ---------------------- |
+| Title : String <br> Creator : String <br> Message : String <br> Time : DATETIME | Thread : Integer <br> User : String <br> Message : String <br> Time : DATETIME | |
