@@ -77,6 +77,6 @@
 
 Class Diagram
 
-|        Thread        |        Response        |
-| -------------------- | ---------------------- |
-| Title : String <br> Creator : String <br> Message : String <br> Time : DATETIME | Thread : Integer <br> User : String <br> Message : String <br> Time : DATETIME | |
+|        Thread        |        Response        |         User        |
+| -------------------- | ---------------------- | ------------------- |
+| Title : String <br> Creator : String <br> Message : String <br> Time : DATETIME | Thread : Integer <br> User : Integer <br> Message : String <br> Time : DATETIME | Username : String <br> Date of Birth : DATETIME <br> Creation : DATETIME <br> Bio : String |
